@@ -1,7 +1,7 @@
 {
   "name": "imglens",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Local zero-upload image forensics & diff viewer (ELA, 2D FFT, Noise Residuals, Metadata, Wipe Diff)",
   "type": "module",
   "scripts": {

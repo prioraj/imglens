@@ -20,7 +20,7 @@ A lightweight, **100% local, zero-upload** image forensics and visual diff studi
 
 Grab the standalone Windows executable from [**Releases**](https://github.com/prioraj/imglens/releases/latest):
 
-1. Download **`ImgLens-v1.0.0-windows.exe`** (`5.7 MB`)
+1. Download **`ImgLens-v1.1.0-windows.exe`** (`5.8 MB`)
 2. Double-click to launch — opens `http://127.0.0.1:8780` automatically in your browser.
    *(Optional env vars: `IMGLENS_PORT=8780`, `IMGLENS_NO_BROWSER=1`)*
 
@@ -36,7 +36,7 @@ Grab the standalone Windows executable from [**Releases**](https://github.com/pr
   - **Diff Heatmap:** Per-pixel difference map with **PSNR (dB)**, **SSIM**, **MSE**, and **% changed pixels**.
 - **Colormaps:** Instant switch between **Emerald**, **Mono**, and **Thermal**.
 - **Metadata & Integrity Inspector:** Binary JPEG **EXIF** parser (IFD0/ExifIFD), **PNG** chunk parser (`IHDR`, `tEXt`, `tIME`, `iCCP`), **SHA-256** digest, luminance histogram, and integrity flags.
-- **Built-in Demo Pair:** Opens immediately on a procedurally tampered scene (`sample_tampered.jpg` + `reference_clean.jpg`) showcasing spliced regions, periodic FFT grid spikes, and text overlay ELA anomalies.
+- **Built-in Real Photo Sample Pair:** Opens immediately on a real landscape photograph (`highlands_original.jpg` + `highlands_tampered.jpg`) with a copy-move cloned peak, blurred road patch, JPEG double-compression mismatch (Q68→Q96), and stamped timestamp overlay.
 - **Export PNG:** Save any analysis view directly to disk.
 
 ## Exact Tech Stack
